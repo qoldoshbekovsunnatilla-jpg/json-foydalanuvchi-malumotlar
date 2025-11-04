@@ -1,0 +1,20 @@
+.ota{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px;
+    margin: 0;
+}
+.bola{
+    width: 400px;
+    border-radius: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+  margin-top: 10px;
+      background: linear-gradient(135deg, #dbeafe, #f5d0fe);
+    padding-top: 30px;
+    font-size: 20px;
+    padding: 20px;
+}
+body{
+     background: linear-gradient(135deg, #dbeafe, #f5d0fe);
+}
